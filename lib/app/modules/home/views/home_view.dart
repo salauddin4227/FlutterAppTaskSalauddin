@@ -171,7 +171,6 @@ class HomeView extends GetView<HomeController> {
               ],
             ),
           ),
-
           // Create Form (Collapsible with Animation)
           Obx(() => AnimatedContainer(
             duration: const Duration(milliseconds: 300),
